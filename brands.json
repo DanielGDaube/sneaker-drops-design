@@ -1,0 +1,6 @@
+[
+  {"brandID":  22, "name": "Nike", "headquarters":  {"city": "Beaverton", "country":  "USA"}},
+  {"brandID":  37, "name": "Vans", "headquarters":  {"city": "Costa Mesa", "country":  "USA"}},
+  {"brandID":  45, "name": "Adidas", "headquarters":  {"city": "Herzogenaurach", "country":  "Germany"}},
+  {"brandID":  13, "name": "Sketchers", "headquarters":  {"city": "Manhattan Beach", "country":  "USA"}}
+]
